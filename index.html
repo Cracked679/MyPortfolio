@@ -1,178 +1,81 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link
-      rel="shortcut icon"
-      href="img/icons/favicon.ico"
-      type="image/x-icon"
-    />
-    <title>Shyam Bodke - FullStack Developer</title>
-    <script
-      async
-      src="https://www.googletagmanager.com/gtag/js?id=G-EGCS38D7QN"
-    ></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag() {
-        dataLayer.push(arguments);
-      }
-      gtag("js", new Date());
-
-      gtag("config", "G-EGCS38D7QN");
-    </script>
-    <link
-      href="https://fonts.googleapis.com/css?family=Poppins:300,300i,400,400i,500,500i,600,600i,700,700i,800"
-      rel="stylesheet"
-    />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300&amp;display=swap"
-      rel="stylesheet"
-    />
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.0/dist/css/bootstrap.min.css"
-      integrity="sha384-B0vP5xmATw1+K9KRQjQERJvTumQW0nPEzvF6L/Z6nronJ3oUOFUFpCjEUQouq2+l"
-      crossorigin="anonymous"
-    />
-    <link rel="stylesheet" href="main.css" />
-    <!-- Global site tag (gtag.js) - Google Analytics -->
-  </head>
-  <body>
-    <nav class="navbar navbar-expand-lg navbar-light" id="navbar">
-      <a href="index.html"
-        ><img src="img/icons/logo.png" width="50" alt="" loading="lazy"
-      /></a>
-      <button
-        class="navbar-toggler collapsed"
-        type="button"
-        data-toggle="collapse"
-        data-target="#navbarToggle"
-        aria-controls="navbarToggle"
-        aria-expanded="false"
-        aria-label="Toggle navigation"
-      >
-        <span class="navbar-toggler-icon"></span>
-      </button>
-
-      <div class="navbar-collapse collapse" id="navbarToggle">
-        <ul class="navbar-nav ml-auto mt-2 mt-lg-0">
-          <li class="nav-item">
-            <a class="nav-link" href="/index.html">Home</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="/about.html">About Me</a>
-          </li>
-
-          <li class="nav-item">
-            <a class="nav-link" href="/portfolio.html">Portfolio</a>
-          </li>
-
-          <li class="nav-item">
-            <a class="nav-link" href="/contact.html">Contact</a>
-          </li>
-        </ul>
-      </div>
-    </nav>
-    <div class="container-fluid" id="welcome-section">
-      <div class="row text-top justify-content-center align-items-center">
-        <div class="col-lg-6">
-          <h1>Hi, I'm Shyam Bodke. 👋</h1>
-          <br />
-          <p>Freelance Web Developer. Computer Engineer by SPPU.</p>
-          <p>
-            I am a self-motivated and self-taught professional who likes to
-            solve problems with special care on the design. Passionate for
-            learning new technologies and methodologies.
-          </p>
-          <br />
-          <a href="/about.html" class="subheading">LEARN MORE →</a>
-          <br />
-          <p></p>
-        </div>
-        <div class="col-lg-6 grid-img">
-          <img src="img/hello.svg" alt="Shyam Bodke engineer illustration" />
-        </div>
-      </div>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Shyam Bodke — Incident Manager exploring AI, cloud engineering and DevOps.">
+  <meta name="theme-color" content="#102332">
+  <title>Shyam Bodke | Incident Management & Engineering</title>
+  <link rel="icon" href="img/icons/favicon.ico">
+  <link rel="stylesheet" href="portfolio.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header">
+    <div class="wrap navigation">
+      <a class="brand" href="#main"><span class="monogram" aria-hidden="true">SB</span><span>Shyam Bodke</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#work">Projects</a>
+        <a href="#learning">Learning</a>
+        <a href="https://github.com/Cracked679">GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
     </div>
-    <div id="footer" class="text-center">
-      <div class="container">
-        <div class="socials-media text-center">
-          <ul class="list-unstyled">
-            <li>
-              <a
-                href="https://twitter.com/crackedfordev"
-                target="_blank"
-                rel="noopener"
-              >
-                <img
-                  src="img/icons/twitter.svg"
-                  width="25"
-                  alt=""
-                  loading="lazy"
-                />
-              </a>
-            </li>
-            <li>
-              <a
-                href="mailto:crackedfordev@gmail.com"
-                target="_blank"
-                rel="noopener"
-              >
-                <img
-                  src="img/icons/mail.svg"
-                  width="25"
-                  alt=""
-                  loading="lazy"
-                />
-              </a>
-            </li>
-            <li>
-              <a
-                href="https://linkedin.com/in/shyam-bodke"
-                target="_blank"
-                rel="noopener"
-              >
-                <img
-                  src="img/icons/linkedin.svg"
-                  width="25"
-                  alt=""
-                  loading="lazy"
-                />
-              </a>
-            </li>
-            <li>
-              <a
-                id="profile-link"
-                href="https://github.com/cracked679"
-                target="_blank"
-                rel="noopener"
-              >
-                <img
-                  src="img/icons/github.svg"
-                  width="25"
-                  alt=""
-                  loading="lazy"
-                />
-              </a>
-            </li>
-          </ul>
+  </header>
+  <main id="main">
+    <section class="hero" id="about">
+      <div class="wrap hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">SPECIALIST · INCIDENT MANAGER</p>
+          <h1>Building toward<br><em>more reliable</em><br>technology.</h1>
+          <p class="lead">I'm Shyam, an IT operations professional with a software development background. I’m exploring AI, cloud engineering and DevOps to make incident response and service reliability better.</p>
+          <div class="actions">
+            <a class="button primary" href="#work">Explore my projects <span aria-hidden="true">↓</span></a>
+            <a class="button secondary" href="https://www.linkedin.com/in/shyam-bodke/">Connect on LinkedIn <span aria-hidden="true">↗</span></a>
+          </div>
         </div>
+        <aside class="focus" aria-label="Professional focus and learning direction">
+          <p class="focus-label">My focus</p>
+          <div class="focus-item"><span class="focus-marker" aria-hidden="true"></span><div><h2>Incident management</h2><p>Operational excellence and service reliability</p></div></div>
+          <div class="focus-item"><span class="focus-marker" aria-hidden="true"></span><div><h2>Cloud &amp; DevOps</h2><p>Infrastructure, automation and observability</p></div></div>
+          <div class="focus-item"><span class="focus-marker" aria-hidden="true"></span><div><h2>Applied AI</h2><p>Practical tools for IT operations</p></div></div>
+          <div class="focus-footer">Learning through hands-on personal projects.</div>
+        </aside>
       </div>
-    </div>
-  </body>
-  <script
-    src="https://code.jquery.com/jquery-3.5.1.slim.min.js"
-    integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj"
-    crossorigin="anonymous"
-  ></script>
-  <script
-    src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.0/dist/js/bootstrap.bundle.min.js"
-    integrity="sha384-Piv4xVNRyMGpqkS2by6br4gNJ7DXjqk09RmUpJ8jgGtD7zP9yug3goQfGII0yAns"
-    crossorigin="anonymous"
-  ></script>
-
-  <script src="script.js"></script>
+    </section>
+    <section id="work" class="section wrap">
+      <div class="section-heading"><div><p class="eyebrow dark">SELECTED WORK</p><h2>Projects &amp; experiments</h2></div><p>Earlier development projects that form the foundation for my next engineering journey.</p></div>
+      <div class="project-grid">
+        <article class="project cloud">
+          <div class="project-art architecture" aria-hidden="true"><div class="arch-node">React client</div><span>↕</span><div class="arch-node">API Gateway</div><span>↕</span><div class="arch-node">AWS Lambda</div></div>
+          <div class="project-content"><p class="category">CLOUD APPLICATION</p><h3>Serverless Notes</h3><p>Historical AWS Lambda CRUD and billing backend with a React frontend. A foundation for learning cloud application design.</p><ul class="tags" aria-label="Technologies"><li>AWS Lambda</li><li>Node.js</li><li>React</li></ul><a href="https://github.com/Cracked679/serverless-stack-api">Backend source <span aria-hidden="true">↗</span></a> <a href="https://github.com/Cracked679/serverless-stack-client">Client source <span aria-hidden="true">↗</span></a></div>
+        </article>
+        <article class="project social">
+          <div class="project-art architecture" aria-hidden="true"><div class="arch-node">React + Redux</div><span>↕</span><div class="arch-node">Express</div><span>↕</span><div class="arch-node">Firebase</div></div>
+          <div class="project-content"><p class="category">FULL-STACK APPLICATION</p><h3>WeShare</h3><p>A social networking learning application exploring client state, backend APIs and Firebase integration.</p><ul class="tags" aria-label="Technologies"><li>React</li><li>Express</li><li>Firebase</li></ul><a href="https://github.com/Cracked679/WeShare">View source <span aria-hidden="true">↗</span></a></div>
+        </article>
+        <article class="project">
+          <div class="project-art image-art"><img src="img/foodscape.png" alt="Screenshot of the FoodScape responsive restaurant website" loading="lazy" width="1200" height="675"></div>
+          <div class="project-content"><p class="category">FRONTEND DEVELOPMENT</p><h3>FoodScape</h3><p>A hand-coded responsive restaurant website exploring layout, imagery and design for different screen sizes.</p><ul class="tags" aria-label="Technologies"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul><a href="https://github.com/Cracked679/FoodScape">View source <span aria-hidden="true">↗</span></a></div>
+        </article>
+        <article class="project">
+          <div class="project-art image-art"><img src="img/khabar.png" alt="Screenshot of the Khabar Android newsreader" loading="lazy" width="1200" height="675"></div>
+          <div class="project-content"><p class="category">MOBILE DEVELOPMENT</p><h3>Khabar</h3><p>An Android newsreader using the Guardian API, built as an exercise in external API integration.</p><ul class="tags" aria-label="Technologies"><li>Java</li><li>Android</li><li>REST API</li></ul><a href="https://github.com/Cracked679/Khabar">View source <span aria-hidden="true">↗</span></a></div>
+        </article>
+      </div>
+    </section>
+    <section id="learning" class="learning">
+      <div class="wrap section">
+        <div class="section-heading"><div><p class="eyebrow dark">WHAT'S NEXT</p><h2>Learning roadmap</h2></div><p>Personal experiments using synthetic data, free local tooling and a focus on practical engineering skills.</p></div>
+        <div class="learning-grid">
+          <article><h3>AI Incident Copilot</h3><p>Explore incident summarization, investigation assistance and structured RCA drafts.</p><span>Python · FastAPI · LLM applications</span></article>
+          <article><h3>Service Reliability Lab</h3><p>Learn service metrics, simulated outages, monitoring and operational troubleshooting.</p><span>Docker · Prometheus · Grafana</span></article>
+          <article><h3>Cloud &amp; CI/CD Lab</h3><p>Practice reproducible infrastructure, testing and automated delivery in a personal sandbox.</p><span>Linux · GitHub Actions · Terraform</span></article>
+        </div>
+        <p class="note">These are learning goals, not claims of deployed products or completed certifications.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="wrap footer-inner"><p>Shyam Bodke · Incident Management &amp; Engineering</p><div><a href="https://github.com/Cracked679">GitHub ↗</a><a href="https://www.linkedin.com/in/shyam-bodke/">LinkedIn ↗</a></div></div></footer>
+</body>
 </html>

@@ -1,26 +1,29 @@
-# Personal Portfolio
+# Shyam Bodke — professional portfolio
 
-A multi-page static portfolio created during my earlier web development learning. It demonstrates HTML, CSS and JavaScript, including project, about, resume and contact pages.
+A lightweight, responsive portfolio for my work as an Incident Manager and my learning journey in AI, cloud engineering and DevOps.
 
-## Current direction
-
-I'm a Specialist – Incident Manager, developing a portfolio focused on service reliability, AI applications, cloud engineering and DevOps. This site is historical and its career details and links may be out of date.
+The home page introduces my professional direction, selected historical projects and future learning goals. It uses ordinary HTML and CSS, with existing screenshots of FoodScape and Khabar. No new external services, tracking scripts, build dependencies or hosting subscriptions are required.
 
 ## Run locally
 
-Open `index.html` in your browser, or serve the repository using a local static HTTP server. With Python 3 installed:
+With Python 3 installed, start a local static server from the repository:
 
 ```sh
 python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
-Then open http://127.0.0.1:8000. No hosting or paid service is needed.
+Visit http://127.0.0.1:8000.
 
-## Modernization roadmap
+## Status
 
-- Review and update career information and project links.
-- Improve accessibility and responsive layouts.
-- Remove obsolete scripts and external dependencies where practical.
-- Add local validation and automated checks before publishing.
+This branch modernizes the home page and introduces portfolio.css. Earlier standalone pages and assets remain in the repository as historical material; review them and remove or update any stale personal information before publishing them. The redesigned page links to GitHub and LinkedIn rather than relying on those pages.
 
-See [my current GitHub profile](https://github.com/Cracked679) for my professional focus.
+The project cards describe earlier learning projects, not production deployments. Learning roadmap items are goals rather than completed certifications or products.
+
+## Further improvements
+
+- Test the layout on desktop and mobile browsers and check accessibility.
+- Review old resume/contact pages for accuracy and privacy before any publication.
+- Add new projects as they become demonstrable.
+
+See [my GitHub profile](https://github.com/Cracked679) for my current engineering direction.
